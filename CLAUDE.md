@@ -29,3 +29,10 @@ Tarifas de verano confirmadas en correos enviados:
 Cuando los suministros van incluidos en el precio, lo están **hasta 100 € al mes**. Lo que pase de esa cantidad lo paga el inquilino.
 
 - Nunca escribas solo "suministros incluidos": añade siempre "hasta 100 € al mes".
+
+## Precios en la base de datos: son del propietario, no PVP
+
+En Supabase, `pisos.tnormal` y `pisos.tverano` son la renta del **propietario**. El precio al cliente (PVP total) es más alto, porque incluye la comisión.
+
+- A un cliente nunca le des los precios de `pisos`: usa el PVP (la tabla de arriba o los correos enviados).
+- Si no conoces el PVP de un piso, pregúntalo antes de responder.
